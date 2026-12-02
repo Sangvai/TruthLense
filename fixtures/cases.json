@@ -1,0 +1,723 @@
+[
+  {
+    "id": "graduate-demo",
+    "description": "A forwarded graduate recruitment message mixes five claims about a fictional Pune opening.",
+    "message": "Forwarded placement message\nNorthstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nJob title: Graduate Data Analyst\nApplication deadline: 2026-12-15\nHiring process: Online SQL assessment and HR interview\nInterview location: Pune office\nApplication fee: INR 499",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Graduate Analyst careers notice",
+        "url": "https://careers.graduate-demo.example/notices/p1",
+        "text": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nJob title: Graduate Data Analyst",
+        "published": "2026-12-04",
+        "publisher": "careers.graduate-demo.example",
+        "origin": "graduate-demo-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Graduate Analyst careers notice",
+        "url": "https://careers.graduate-demo.example/notices/p2",
+        "text": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nApplication deadline: 2026-12-19",
+        "published": "2026-12-04",
+        "publisher": "careers.graduate-demo.example",
+        "origin": "graduate-demo-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P3",
+        "title": "Graduate Analyst careers notice",
+        "url": "https://careers.graduate-demo.example/notices/p3",
+        "text": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nHiring process: Online SQL assessment and HR interview",
+        "published": "2026-12-04",
+        "publisher": "careers.graduate-demo.example",
+        "origin": "graduate-demo-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P4",
+        "title": "Graduate Analyst careers notice",
+        "url": "https://careers.graduate-demo.example/notices/p4",
+        "text": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nInterview location: Pune office",
+        "published": "2026-12-04",
+        "publisher": "careers.graduate-demo.example",
+        "origin": "graduate-demo-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P5",
+        "title": "Campus placement office notice",
+        "url": "https://campus.graduate-demo.example/notices/p5",
+        "text": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nInterview location: Remote video interview",
+        "published": "2026-12-06",
+        "publisher": "campus.graduate-demo.example",
+        "origin": "graduate-demo-campus",
+        "authority": "first-party"
+      },
+      {
+        "id": "P6",
+        "title": "Student bulletin reprint",
+        "url": "https://bulletin.graduate-demo.example/notices/p6",
+        "text": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nApplication deadline: 2026-12-19",
+        "published": null,
+        "publisher": "bulletin.graduate-demo.example",
+        "origin": "graduate-demo-primary",
+        "authority": "secondary"
+      }
+    ]
+  },
+  {
+    "id": "deadline-early",
+    "description": "Deadline early",
+    "message": "Placement update\nAsterline Systems | Data Analyst | Pune | Graduate intake 2026\nApplication deadline: 2026-12-15",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Asterline Systems recruiting notice",
+        "url": "https://careers.deadline-early.example/notices/p1",
+        "text": "Asterline Systems | Data Analyst | Pune | Graduate intake 2026\nApplication deadline: 2026-12-22",
+        "published": "2026-12-02",
+        "publisher": "careers.deadline-early.example",
+        "origin": "deadline-early-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "deadline-late",
+    "description": "Deadline late",
+    "message": "Placement update\nCedarvale Analytics | Data Analyst | Mumbai | Graduate intake 2026\nApplication deadline: 2027-01-08",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Cedarvale Analytics recruiting notice",
+        "url": "https://careers.deadline-late.example/notices/p1",
+        "text": "Cedarvale Analytics | Data Analyst | Mumbai | Graduate intake 2026\nApplication deadline: 2026-12-29",
+        "published": "2026-12-02",
+        "publisher": "careers.deadline-late.example",
+        "origin": "deadline-late-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "deadline-month",
+    "description": "Deadline month",
+    "message": "Placement update\nJuniper Arc Labs | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-11-04",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Juniper Arc Labs recruiting notice",
+        "url": "https://careers.deadline-month.example/notices/p1",
+        "text": "Juniper Arc Labs | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-04",
+        "published": "2026-12-02",
+        "publisher": "careers.deadline-month.example",
+        "origin": "deadline-month-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "title-mismatch",
+    "description": "Title mismatch",
+    "message": "Placement update\nMeridian Finch | Requisition 504 | Chennai | Graduate intake 2026\nJob title: Business Analyst",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Meridian Finch recruiting notice",
+        "url": "https://careers.title-mismatch.example/notices/p1",
+        "text": "Meridian Finch | Requisition 504 | Chennai | Graduate intake 2026\nJob title: Data Analyst",
+        "published": "2026-12-02",
+        "publisher": "careers.title-mismatch.example",
+        "origin": "title-mismatch-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "fee-disagrees",
+    "description": "Fee disagrees",
+    "message": "Placement update\nNorthstar Quill Technologies | Data Analyst | Hyderabad | Graduate intake 2026\nApplication fee: INR 499",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Northstar Quill Technologies recruiting notice",
+        "url": "https://careers.fee-disagrees.example/notices/p1",
+        "text": "Northstar Quill Technologies | Data Analyst | Hyderabad | Graduate intake 2026\nApplication fee: INR 0",
+        "published": "2026-12-02",
+        "publisher": "careers.fee-disagrees.example",
+        "origin": "fee-disagrees-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "process-disagrees",
+    "description": "Process disagrees",
+    "message": "Placement update\nWillowridge Data | Data Analyst | Nashik | Graduate intake 2026\nHiring process: One HR interview",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Willowridge Data recruiting notice",
+        "url": "https://careers.process-disagrees.example/notices/p1",
+        "text": "Willowridge Data | Data Analyst | Nashik | Graduate intake 2026\nHiring process: Assessment followed by two interviews",
+        "published": "2026-12-02",
+        "publisher": "careers.process-disagrees.example",
+        "origin": "process-disagrees-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "venue-disagrees",
+    "description": "Venue disagrees",
+    "message": "Placement update\nHarborlark Digital | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Mumbai office",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Harborlark Digital recruiting notice",
+        "url": "https://careers.venue-disagrees.example/notices/p1",
+        "text": "Harborlark Digital | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Pune office",
+        "published": "2026-12-02",
+        "publisher": "careers.venue-disagrees.example",
+        "origin": "venue-disagrees-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "venue-format",
+    "description": "Venue format",
+    "message": "Placement update\nSilverfern Logic | Data Analyst | Indore | Graduate intake 2026\nInterview location: On-site in Pune",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Silverfern Logic recruiting notice",
+        "url": "https://careers.venue-format.example/notices/p1",
+        "text": "Silverfern Logic | Data Analyst | Indore | Graduate intake 2026\nInterview location: Remote video interview",
+        "published": "2026-12-02",
+        "publisher": "careers.venue-format.example",
+        "origin": "venue-format-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "deadline-confirmed",
+    "description": "Deadline confirmed",
+    "message": "Placement update\nAsterline Systems | Data Analyst | Mumbai | Graduate intake 2026\nApplication deadline: 2026-12-21",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Asterline Systems recruiting notice",
+        "url": "https://careers.deadline-confirmed.example/notices/p1",
+        "text": "Asterline Systems | Data Analyst | Mumbai | Graduate intake 2026\nApplication deadline: 2026-12-21",
+        "published": "2026-12-02",
+        "publisher": "careers.deadline-confirmed.example",
+        "origin": "deadline-confirmed-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "fee-confirmed-free",
+    "description": "Fee confirmed free",
+    "message": "Placement update\nCedarvale Analytics | Data Analyst | Bengaluru | Graduate intake 2026\nApplication fee: INR 0",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Cedarvale Analytics recruiting notice",
+        "url": "https://careers.fee-confirmed-free.example/notices/p1",
+        "text": "Cedarvale Analytics | Data Analyst | Bengaluru | Graduate intake 2026\nApplication fee: INR 0",
+        "published": "2026-12-02",
+        "publisher": "careers.fee-confirmed-free.example",
+        "origin": "fee-confirmed-free-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "fee-confirmed-paid",
+    "description": "Fee confirmed paid",
+    "message": "Placement update\nJuniper Arc Labs | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 200",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Juniper Arc Labs recruiting notice",
+        "url": "https://careers.fee-confirmed-paid.example/notices/p1",
+        "text": "Juniper Arc Labs | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 200",
+        "published": "2026-12-02",
+        "publisher": "careers.fee-confirmed-paid.example",
+        "origin": "fee-confirmed-paid-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "role-confirmed",
+    "description": "Role confirmed",
+    "message": "Placement update\nMeridian Finch | Requisition 512 | Hyderabad | Graduate intake 2026\nJob title: Data Analyst",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Meridian Finch recruiting notice",
+        "url": "https://careers.role-confirmed.example/notices/p1",
+        "text": "Meridian Finch | Requisition 512 | Hyderabad | Graduate intake 2026\nJob title: Data Analyst",
+        "published": "2026-12-02",
+        "publisher": "careers.role-confirmed.example",
+        "origin": "role-confirmed-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "process-confirmed",
+    "description": "Process confirmed",
+    "message": "Placement update\nNorthstar Quill Technologies | Data Analyst | Nashik | Graduate intake 2026\nHiring process: SQL assessment and HR interview",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Northstar Quill Technologies recruiting notice",
+        "url": "https://careers.process-confirmed.example/notices/p1",
+        "text": "Northstar Quill Technologies | Data Analyst | Nashik | Graduate intake 2026\nHiring process: SQL assessment and HR interview",
+        "published": "2026-12-02",
+        "publisher": "careers.process-confirmed.example",
+        "origin": "process-confirmed-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "venue-confirmed",
+    "description": "Venue confirmed",
+    "message": "Placement update\nWillowridge Data | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Bengaluru office",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Willowridge Data recruiting notice",
+        "url": "https://careers.venue-confirmed.example/notices/p1",
+        "text": "Willowridge Data | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Bengaluru office",
+        "published": "2026-12-02",
+        "publisher": "careers.venue-confirmed.example",
+        "origin": "venue-confirmed-primary",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "repeated-notice",
+    "description": "Repeated notice",
+    "message": "Placement update\nHarborlark Digital | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-19",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Harborlark Digital recruiting notice",
+        "url": "https://careers.repeated-notice.example/notices/p1",
+        "text": "Harborlark Digital | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-19",
+        "published": "2026-12-02",
+        "publisher": "careers.repeated-notice.example",
+        "origin": "repeated-notice-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Bulletin reprint",
+        "url": "https://bulletin.repeated-notice.example/notices/p2",
+        "text": "Harborlark Digital | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-19",
+        "published": null,
+        "publisher": "bulletin.repeated-notice.example",
+        "origin": "repeated-notice-primary",
+        "authority": "secondary"
+      }
+    ]
+  },
+  {
+    "id": "secondary-confirmation",
+    "description": "Secondary confirmation",
+    "message": "Placement update\nSilverfern Logic | Data Analyst | Pune | Graduate intake 2026\nHiring process: Take-home task",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Silverfern Logic recruiting notice",
+        "url": "https://localdesk.secondary-confirmation.example/notices/p1",
+        "text": "Silverfern Logic | Data Analyst | Pune | Graduate intake 2026\nHiring process: Take-home task",
+        "published": "2026-12-02",
+        "publisher": "localdesk.secondary-confirmation.example",
+        "origin": "secondary-confirmation-primary",
+        "authority": "secondary"
+      }
+    ]
+  },
+  {
+    "id": "deadline-conflict",
+    "description": "Deadline conflict",
+    "message": "Placement update\nAsterline Systems | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-23",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Asterline Systems recruiting notice",
+        "url": "https://careers.deadline-conflict.example/notices/p1",
+        "text": "Asterline Systems | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-23",
+        "published": "2026-12-02",
+        "publisher": "careers.deadline-conflict.example",
+        "origin": "deadline-conflict-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Asterline Systems recruiting notice",
+        "url": "https://campus.deadline-conflict.example/notices/p2",
+        "text": "Asterline Systems | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-30",
+        "published": "2026-12-03",
+        "publisher": "campus.deadline-conflict.example",
+        "origin": "deadline-conflict-partner",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "fee-conflict",
+    "description": "Fee conflict",
+    "message": "Placement update\nCedarvale Analytics | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 0",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Cedarvale Analytics recruiting notice",
+        "url": "https://careers.fee-conflict.example/notices/p1",
+        "text": "Cedarvale Analytics | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 0",
+        "published": "2026-12-02",
+        "publisher": "careers.fee-conflict.example",
+        "origin": "fee-conflict-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Cedarvale Analytics recruiting notice",
+        "url": "https://campus.fee-conflict.example/notices/p2",
+        "text": "Cedarvale Analytics | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 300",
+        "published": "2026-12-03",
+        "publisher": "campus.fee-conflict.example",
+        "origin": "fee-conflict-partner",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "process-conflict",
+    "description": "Process conflict",
+    "message": "Placement update\nJuniper Arc Labs | Data Analyst | Hyderabad | Graduate intake 2026\nHiring process: Two interviews",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Juniper Arc Labs recruiting notice",
+        "url": "https://careers.process-conflict.example/notices/p1",
+        "text": "Juniper Arc Labs | Data Analyst | Hyderabad | Graduate intake 2026\nHiring process: Two interviews",
+        "published": "2026-12-02",
+        "publisher": "careers.process-conflict.example",
+        "origin": "process-conflict-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Juniper Arc Labs recruiting notice",
+        "url": "https://campus.process-conflict.example/notices/p2",
+        "text": "Juniper Arc Labs | Data Analyst | Hyderabad | Graduate intake 2026\nHiring process: Assessment and one interview",
+        "published": "2026-12-03",
+        "publisher": "campus.process-conflict.example",
+        "origin": "process-conflict-partner",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "interview-city-conflict",
+    "description": "Interview city conflict",
+    "message": "Placement update\nMeridian Finch | Data Analyst | Nashik | Graduate intake 2026\nInterview location: Chennai office",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Meridian Finch recruiting notice",
+        "url": "https://careers.interview-city-conflict.example/notices/p1",
+        "text": "Meridian Finch | Data Analyst | Nashik | Graduate intake 2026\nInterview location: Chennai office",
+        "published": "2026-12-02",
+        "publisher": "careers.interview-city-conflict.example",
+        "origin": "interview-city-conflict-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Meridian Finch recruiting notice",
+        "url": "https://campus.interview-city-conflict.example/notices/p2",
+        "text": "Meridian Finch | Data Analyst | Nashik | Graduate intake 2026\nInterview location: Hyderabad office",
+        "published": "2026-12-03",
+        "publisher": "campus.interview-city-conflict.example",
+        "origin": "interview-city-conflict-partner",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "title-conflict",
+    "description": "Title conflict",
+    "message": "Placement update\nNorthstar Quill Technologies | Requisition 521 | Ahmedabad | Graduate intake 2026\nJob title: Analytics Associate",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Northstar Quill Technologies recruiting notice",
+        "url": "https://careers.title-conflict.example/notices/p1",
+        "text": "Northstar Quill Technologies | Requisition 521 | Ahmedabad | Graduate intake 2026\nJob title: Analytics Associate",
+        "published": "2026-12-02",
+        "publisher": "careers.title-conflict.example",
+        "origin": "title-conflict-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Northstar Quill Technologies recruiting notice",
+        "url": "https://campus.title-conflict.example/notices/p2",
+        "text": "Northstar Quill Technologies | Requisition 521 | Ahmedabad | Graduate intake 2026\nJob title: Business Analyst",
+        "published": "2026-12-03",
+        "publisher": "campus.title-conflict.example",
+        "origin": "title-conflict-partner",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "deadline-conflict-with-reprint",
+    "description": "Deadline conflict with reprint",
+    "message": "Placement update\nWillowridge Data | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-17",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Willowridge Data recruiting notice",
+        "url": "https://careers.deadline-conflict-with-reprint.example/notices/p1",
+        "text": "Willowridge Data | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-17",
+        "published": "2026-12-02",
+        "publisher": "careers.deadline-conflict-with-reprint.example",
+        "origin": "deadline-conflict-with-reprint-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Willowridge Data recruiting notice",
+        "url": "https://campus.deadline-conflict-with-reprint.example/notices/p2",
+        "text": "Willowridge Data | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-21",
+        "published": "2026-12-03",
+        "publisher": "campus.deadline-conflict-with-reprint.example",
+        "origin": "deadline-conflict-with-reprint-partner",
+        "authority": "first-party"
+      },
+      {
+        "id": "P3",
+        "title": "Bulletin reprint",
+        "url": "https://bulletin.deadline-conflict-with-reprint.example/notices/p3",
+        "text": "Willowridge Data | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-17",
+        "published": null,
+        "publisher": "bulletin.deadline-conflict-with-reprint.example",
+        "origin": "deadline-conflict-with-reprint-primary",
+        "authority": "secondary"
+      }
+    ]
+  },
+  {
+    "id": "venue-format-conflict",
+    "description": "Venue format conflict",
+    "message": "Placement update\nHarborlark Digital | Data Analyst | Pune | Graduate intake 2026\nInterview location: Remote video interview",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Harborlark Digital recruiting notice",
+        "url": "https://careers.venue-format-conflict.example/notices/p1",
+        "text": "Harborlark Digital | Data Analyst | Pune | Graduate intake 2026\nInterview location: Remote video interview",
+        "published": "2026-12-02",
+        "publisher": "careers.venue-format-conflict.example",
+        "origin": "venue-format-conflict-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Harborlark Digital recruiting notice",
+        "url": "https://campus.venue-format-conflict.example/notices/p2",
+        "text": "Harborlark Digital | Data Analyst | Pune | Graduate intake 2026\nInterview location: Ahmedabad office",
+        "published": "2026-12-03",
+        "publisher": "campus.venue-format-conflict.example",
+        "origin": "venue-format-conflict-partner",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "process-conflict-secondary",
+    "description": "Process conflict secondary",
+    "message": "Placement update\nSilverfern Logic | Data Analyst | Mumbai | Graduate intake 2026\nHiring process: Panel interview",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Silverfern Logic recruiting notice",
+        "url": "https://careers.process-conflict-secondary.example/notices/p1",
+        "text": "Silverfern Logic | Data Analyst | Mumbai | Graduate intake 2026\nHiring process: Panel interview",
+        "published": "2026-12-02",
+        "publisher": "careers.process-conflict-secondary.example",
+        "origin": "process-conflict-secondary-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Silverfern Logic recruiting notice",
+        "url": "https://localdesk.process-conflict-secondary.example/notices/p2",
+        "text": "Silverfern Logic | Data Analyst | Mumbai | Graduate intake 2026\nHiring process: Individual interview",
+        "published": "2026-12-03",
+        "publisher": "localdesk.process-conflict-secondary.example",
+        "origin": "process-conflict-secondary-partner",
+        "authority": "secondary"
+      }
+    ]
+  },
+  {
+    "id": "similar-role",
+    "description": "Similar role",
+    "message": "Placement update\nAsterline Systems | Data Analyst | Chennai | Graduate intake 2026\nApplication deadline: 2026-12-18",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Asterline Systems recruiting notice",
+        "url": "https://careers.similar-role.example/notices/p1",
+        "text": "Asterline Systems | Data Analytics Associate | Chennai | Graduate intake 2026\nApplication deadline: 2026-12-30",
+        "published": "2026-12-02",
+        "publisher": "careers.similar-role.example",
+        "origin": "similar-role-P1",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "other-city",
+    "description": "Other city",
+    "message": "Placement update\nCedarvale Analytics | Data Analyst | Hyderabad | Graduate intake 2026\nApplication fee: INR 450",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Cedarvale Analytics recruiting notice",
+        "url": "https://careers.other-city.example/notices/p1",
+        "text": "Cedarvale Analytics | Data Analyst | Visakhapatnam | Graduate intake 2026\nApplication fee: INR 0",
+        "published": "2026-12-02",
+        "publisher": "careers.other-city.example",
+        "origin": "other-city-P1",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "older-cycle",
+    "description": "Older cycle",
+    "message": "Placement update\nJuniper Arc Labs | Data Analyst | Nashik | Graduate intake 2026\nApplication deadline: 2026-12-18",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Juniper Arc Labs recruiting notice",
+        "url": "https://careers.older-cycle.example/notices/p1",
+        "text": "Juniper Arc Labs | Data Analyst | Nashik | Graduate intake 2025\nApplication deadline: 2025-12-30",
+        "published": "2026-12-02",
+        "publisher": "careers.older-cycle.example",
+        "origin": "older-cycle-P1",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "different-company",
+    "description": "Different company",
+    "message": "Placement update\nMeridian Finch | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Pune office",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Red Alder Research recruiting notice",
+        "url": "https://careers.different-company.example/notices/p1",
+        "text": "Red Alder Research | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Nashik office",
+        "published": "2026-12-02",
+        "publisher": "careers.different-company.example",
+        "origin": "different-company-P1",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "missing-listing",
+    "description": "Missing listing",
+    "message": "Placement update\nNorthstar Quill Technologies | Requisition 529 | Indore | Graduate intake 2026\nJob title: Data Scientist",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Northstar Quill Technologies recruiting notice",
+        "url": "https://careers.missing-listing.example/notices/p1",
+        "text": "Northstar Quill Technologies careers\nThere are no searchable listings on this page today. Archived notices may be unavailable.",
+        "published": "2026-12-02",
+        "publisher": "careers.missing-listing.example",
+        "origin": "missing-listing-P1",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "quoted-allegation",
+    "description": "Quoted allegation",
+    "message": "Placement update\nWillowridge Data | Data Analyst | Pune | Graduate intake 2026\nApplication fee: INR 999",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Willowridge Data recruiting notice",
+        "url": "https://careers.quoted-allegation.example/notices/p1",
+        "text": "Willowridge Data campus monitoring bulletin\nA student forwarded a message that said, “Application fee: INR 999”. The bulletin reproduces this claim for review and says its authors could not establish whether it applies to the Data Analyst opening in Pune for Graduate intake 2026.",
+        "published": "2026-12-02",
+        "publisher": "careers.quoted-allegation.example",
+        "origin": "quoted-allegation-P1",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "silent-on-fees",
+    "description": "Silent on fees",
+    "message": "Placement update\nHarborlark Digital | Data Analyst | Mumbai | Graduate intake 2026\nApplication fee: INR 349",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Selection process only",
+        "url": "https://careers.silent-on-fees.example/notices/p1",
+        "text": "Harborlark Digital | Data Analyst | Mumbai | Graduate intake 2026\nHiring process: Online assessment",
+        "published": "2026-12-02",
+        "publisher": "careers.silent-on-fees.example",
+        "origin": "silent-on-fees-P1",
+        "authority": "first-party"
+      }
+    ]
+  },
+  {
+    "id": "same-notice-inconsistent",
+    "description": "Same notice inconsistent",
+    "message": "Placement update\nSilverfern Logic | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-22",
+    "passages": [
+      {
+        "id": "P1",
+        "title": "Silverfern Logic recruiting notice",
+        "url": "https://careers.same-notice-inconsistent.example/notices/p1",
+        "text": "Silverfern Logic | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-22",
+        "published": "2026-12-02",
+        "publisher": "careers.same-notice-inconsistent.example",
+        "origin": "same-notice-inconsistent-primary",
+        "authority": "first-party"
+      },
+      {
+        "id": "P2",
+        "title": "Silverfern Logic recruiting notice",
+        "url": "https://careers.same-notice-inconsistent.example/notices/p2",
+        "text": "Silverfern Logic | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-29",
+        "published": "2026-12-03",
+        "publisher": "careers.same-notice-inconsistent.example",
+        "origin": "same-notice-inconsistent-primary",
+        "authority": "first-party"
+      }
+    ]
+  }
+]

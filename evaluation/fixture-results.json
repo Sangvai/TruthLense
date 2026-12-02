@@ -1,0 +1,1970 @@
+{
+  "mode": "deterministic fixture checks",
+  "status": "passed",
+  "cases_passed": 33,
+  "case_count": 33,
+  "claims_passed": 37,
+  "claim_count": 37,
+  "results": [
+    {
+      "case_id": "graduate-demo",
+      "description": "A forwarded graduate recruitment message mixes five claims about a fictional Pune opening.",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Graduate Analyst careers notice",
+              "url": "https://careers.graduate-demo.example/notices/p1",
+              "excerpt": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nJob title: Graduate Data Analyst",
+              "published": "2026-12-04",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        },
+        {
+          "claim_id": "C2",
+          "passed": true,
+          "expected": {
+            "claim_id": "C2",
+            "verdict": "Contradicted",
+            "references": [
+              "P2",
+              "P6"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P2": "contradict",
+              "P6": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P2",
+              "P6"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P2": "contradict",
+              "P6": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P2",
+              "title": "Graduate Analyst careers notice",
+              "url": "https://careers.graduate-demo.example/notices/p2",
+              "excerpt": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nApplication deadline: 2026-12-19",
+              "published": "2026-12-04",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": "2026-12-19"
+            },
+            {
+              "passage_id": "P6",
+              "title": "Student bulletin reprint",
+              "url": "https://bulletin.graduate-demo.example/notices/p6",
+              "excerpt": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nApplication deadline: 2026-12-19",
+              "published": null,
+              "relation": "contradict",
+              "authority": "secondary",
+              "origin": "P2",
+              "event_date": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "claim_id": "C3",
+          "passed": true,
+          "expected": {
+            "claim_id": "C3",
+            "verdict": "Supported",
+            "references": [
+              "P3"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P3": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P3"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P3": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P3",
+              "title": "Graduate Analyst careers notice",
+              "url": "https://careers.graduate-demo.example/notices/p3",
+              "excerpt": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nHiring process: Online SQL assessment and HR interview",
+              "published": "2026-12-04",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P3",
+              "event_date": null
+            }
+          ]
+        },
+        {
+          "claim_id": "C4",
+          "passed": true,
+          "expected": {
+            "claim_id": "C4",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P4",
+              "P5"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P4": "support",
+              "P5": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P4",
+              "P5"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P4": "support",
+              "P5": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P4",
+              "title": "Graduate Analyst careers notice",
+              "url": "https://careers.graduate-demo.example/notices/p4",
+              "excerpt": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nInterview location: Pune office",
+              "published": "2026-12-04",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P4",
+              "event_date": null
+            },
+            {
+              "passage_id": "P5",
+              "title": "Campus placement office notice",
+              "url": "https://campus.graduate-demo.example/notices/p5",
+              "excerpt": "Northstar Quill Technologies | Graduate Data Analyst | Pune | Graduate intake 2026\nInterview location: Remote video interview",
+              "published": "2026-12-06",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P5",
+              "event_date": null
+            }
+          ]
+        },
+        {
+          "claim_id": "C5",
+          "passed": true,
+          "expected": {
+            "claim_id": "C5",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [],
+            "groups": 0,
+            "relations": {}
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [],
+            "groups": 0,
+            "relations": {}
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": []
+        }
+      ]
+    },
+    {
+      "case_id": "deadline-early",
+      "description": "Deadline early",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Asterline Systems recruiting notice",
+              "url": "https://careers.deadline-early.example/notices/p1",
+              "excerpt": "Asterline Systems | Data Analyst | Pune | Graduate intake 2026\nApplication deadline: 2026-12-22",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "deadline-late",
+      "description": "Deadline late",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Cedarvale Analytics recruiting notice",
+              "url": "https://careers.deadline-late.example/notices/p1",
+              "excerpt": "Cedarvale Analytics | Data Analyst | Mumbai | Graduate intake 2026\nApplication deadline: 2026-12-29",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "deadline-month",
+      "description": "Deadline month",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Juniper Arc Labs recruiting notice",
+              "url": "https://careers.deadline-month.example/notices/p1",
+              "excerpt": "Juniper Arc Labs | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-04",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "title-mismatch",
+      "description": "Title mismatch",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Meridian Finch recruiting notice",
+              "url": "https://careers.title-mismatch.example/notices/p1",
+              "excerpt": "Meridian Finch | Requisition 504 | Chennai | Graduate intake 2026\nJob title: Data Analyst",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "fee-disagrees",
+      "description": "Fee disagrees",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Northstar Quill Technologies recruiting notice",
+              "url": "https://careers.fee-disagrees.example/notices/p1",
+              "excerpt": "Northstar Quill Technologies | Data Analyst | Hyderabad | Graduate intake 2026\nApplication fee: INR 0",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "process-disagrees",
+      "description": "Process disagrees",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Willowridge Data recruiting notice",
+              "url": "https://careers.process-disagrees.example/notices/p1",
+              "excerpt": "Willowridge Data | Data Analyst | Nashik | Graduate intake 2026\nHiring process: Assessment followed by two interviews",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "venue-disagrees",
+      "description": "Venue disagrees",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Harborlark Digital recruiting notice",
+              "url": "https://careers.venue-disagrees.example/notices/p1",
+              "excerpt": "Harborlark Digital | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Pune office",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "venue-format",
+      "description": "Venue format",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Contradicted",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Silverfern Logic recruiting notice",
+              "url": "https://careers.venue-format.example/notices/p1",
+              "excerpt": "Silverfern Logic | Data Analyst | Indore | Graduate intake 2026\nInterview location: Remote video interview",
+              "published": "2026-12-02",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "deadline-confirmed",
+      "description": "Deadline confirmed",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Asterline Systems recruiting notice",
+              "url": "https://careers.deadline-confirmed.example/notices/p1",
+              "excerpt": "Asterline Systems | Data Analyst | Mumbai | Graduate intake 2026\nApplication deadline: 2026-12-21",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "fee-confirmed-free",
+      "description": "Fee confirmed free",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Cedarvale Analytics recruiting notice",
+              "url": "https://careers.fee-confirmed-free.example/notices/p1",
+              "excerpt": "Cedarvale Analytics | Data Analyst | Bengaluru | Graduate intake 2026\nApplication fee: INR 0",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "fee-confirmed-paid",
+      "description": "Fee confirmed paid",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Juniper Arc Labs recruiting notice",
+              "url": "https://careers.fee-confirmed-paid.example/notices/p1",
+              "excerpt": "Juniper Arc Labs | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 200",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "role-confirmed",
+      "description": "Role confirmed",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Meridian Finch recruiting notice",
+              "url": "https://careers.role-confirmed.example/notices/p1",
+              "excerpt": "Meridian Finch | Requisition 512 | Hyderabad | Graduate intake 2026\nJob title: Data Analyst",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "process-confirmed",
+      "description": "Process confirmed",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Northstar Quill Technologies recruiting notice",
+              "url": "https://careers.process-confirmed.example/notices/p1",
+              "excerpt": "Northstar Quill Technologies | Data Analyst | Nashik | Graduate intake 2026\nHiring process: SQL assessment and HR interview",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "venue-confirmed",
+      "description": "Venue confirmed",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Willowridge Data recruiting notice",
+              "url": "https://careers.venue-confirmed.example/notices/p1",
+              "excerpt": "Willowridge Data | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Bengaluru office",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "repeated-notice",
+      "description": "Repeated notice",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support",
+              "P2": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support",
+              "P2": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Harborlark Digital recruiting notice",
+              "url": "https://careers.repeated-notice.example/notices/p1",
+              "excerpt": "Harborlark Digital | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-19",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-19"
+            },
+            {
+              "passage_id": "P2",
+              "title": "Bulletin reprint",
+              "url": "https://bulletin.repeated-notice.example/notices/p2",
+              "excerpt": "Harborlark Digital | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-19",
+              "published": null,
+              "relation": "support",
+              "authority": "secondary",
+              "origin": "P1",
+              "event_date": "2026-12-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "secondary-confirmation",
+      "description": "Secondary confirmation",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Supported",
+            "references": [
+              "P1"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Silverfern Logic recruiting notice",
+              "url": "https://localdesk.secondary-confirmation.example/notices/p1",
+              "excerpt": "Silverfern Logic | Data Analyst | Pune | Graduate intake 2026\nHiring process: Take-home task",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "secondary",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "deadline-conflict",
+      "description": "Deadline conflict",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Asterline Systems recruiting notice",
+              "url": "https://careers.deadline-conflict.example/notices/p1",
+              "excerpt": "Asterline Systems | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-23",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-23"
+            },
+            {
+              "passage_id": "P2",
+              "title": "Asterline Systems recruiting notice",
+              "url": "https://campus.deadline-conflict.example/notices/p2",
+              "excerpt": "Asterline Systems | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-30",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": "2026-12-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "fee-conflict",
+      "description": "Fee conflict",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Cedarvale Analytics recruiting notice",
+              "url": "https://careers.fee-conflict.example/notices/p1",
+              "excerpt": "Cedarvale Analytics | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 0",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            },
+            {
+              "passage_id": "P2",
+              "title": "Cedarvale Analytics recruiting notice",
+              "url": "https://campus.fee-conflict.example/notices/p2",
+              "excerpt": "Cedarvale Analytics | Data Analyst | Chennai | Graduate intake 2026\nApplication fee: INR 300",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "process-conflict",
+      "description": "Process conflict",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Juniper Arc Labs recruiting notice",
+              "url": "https://careers.process-conflict.example/notices/p1",
+              "excerpt": "Juniper Arc Labs | Data Analyst | Hyderabad | Graduate intake 2026\nHiring process: Two interviews",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            },
+            {
+              "passage_id": "P2",
+              "title": "Juniper Arc Labs recruiting notice",
+              "url": "https://campus.process-conflict.example/notices/p2",
+              "excerpt": "Juniper Arc Labs | Data Analyst | Hyderabad | Graduate intake 2026\nHiring process: Assessment and one interview",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "interview-city-conflict",
+      "description": "Interview city conflict",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Meridian Finch recruiting notice",
+              "url": "https://careers.interview-city-conflict.example/notices/p1",
+              "excerpt": "Meridian Finch | Data Analyst | Nashik | Graduate intake 2026\nInterview location: Chennai office",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            },
+            {
+              "passage_id": "P2",
+              "title": "Meridian Finch recruiting notice",
+              "url": "https://campus.interview-city-conflict.example/notices/p2",
+              "excerpt": "Meridian Finch | Data Analyst | Nashik | Graduate intake 2026\nInterview location: Hyderabad office",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "title-conflict",
+      "description": "Title conflict",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Northstar Quill Technologies recruiting notice",
+              "url": "https://careers.title-conflict.example/notices/p1",
+              "excerpt": "Northstar Quill Technologies | Requisition 521 | Ahmedabad | Graduate intake 2026\nJob title: Analytics Associate",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            },
+            {
+              "passage_id": "P2",
+              "title": "Northstar Quill Technologies recruiting notice",
+              "url": "https://campus.title-conflict.example/notices/p2",
+              "excerpt": "Northstar Quill Technologies | Requisition 521 | Ahmedabad | Graduate intake 2026\nJob title: Business Analyst",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "deadline-conflict-with-reprint",
+      "description": "Deadline conflict with reprint",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2",
+              "P3"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict",
+              "P3": "support"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2",
+              "P3"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict",
+              "P3": "support"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Willowridge Data recruiting notice",
+              "url": "https://careers.deadline-conflict-with-reprint.example/notices/p1",
+              "excerpt": "Willowridge Data | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-17",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-17"
+            },
+            {
+              "passage_id": "P2",
+              "title": "Willowridge Data recruiting notice",
+              "url": "https://campus.deadline-conflict-with-reprint.example/notices/p2",
+              "excerpt": "Willowridge Data | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-21",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": "2026-12-21"
+            },
+            {
+              "passage_id": "P3",
+              "title": "Bulletin reprint",
+              "url": "https://bulletin.deadline-conflict-with-reprint.example/notices/p3",
+              "excerpt": "Willowridge Data | Data Analyst | Indore | Graduate intake 2026\nApplication deadline: 2026-12-17",
+              "published": null,
+              "relation": "support",
+              "authority": "secondary",
+              "origin": "P1",
+              "event_date": "2026-12-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "venue-format-conflict",
+      "description": "Venue format conflict",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Harborlark Digital recruiting notice",
+              "url": "https://careers.venue-format-conflict.example/notices/p1",
+              "excerpt": "Harborlark Digital | Data Analyst | Pune | Graduate intake 2026\nInterview location: Remote video interview",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            },
+            {
+              "passage_id": "P2",
+              "title": "Harborlark Digital recruiting notice",
+              "url": "https://campus.venue-format-conflict.example/notices/p2",
+              "excerpt": "Harborlark Digital | Data Analyst | Pune | Graduate intake 2026\nInterview location: Ahmedabad office",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P2",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "process-conflict-secondary",
+      "description": "Process conflict secondary",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Conflicting evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 2,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Silverfern Logic recruiting notice",
+              "url": "https://careers.process-conflict-secondary.example/notices/p1",
+              "excerpt": "Silverfern Logic | Data Analyst | Mumbai | Graduate intake 2026\nHiring process: Panel interview",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            },
+            {
+              "passage_id": "P2",
+              "title": "Silverfern Logic recruiting notice",
+              "url": "https://localdesk.process-conflict-secondary.example/notices/p2",
+              "excerpt": "Silverfern Logic | Data Analyst | Mumbai | Graduate intake 2026\nHiring process: Individual interview",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "secondary",
+              "origin": "P2",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "similar-role",
+      "description": "Similar role",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Asterline Systems recruiting notice",
+              "url": "https://careers.similar-role.example/notices/p1",
+              "excerpt": "Asterline Systems | Data Analytics Associate | Chennai | Graduate intake 2026\nApplication deadline: 2026-12-30",
+              "published": "2026-12-02",
+              "relation": "context",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "other-city",
+      "description": "Other city",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Cedarvale Analytics recruiting notice",
+              "url": "https://careers.other-city.example/notices/p1",
+              "excerpt": "Cedarvale Analytics | Data Analyst | Visakhapatnam | Graduate intake 2026\nApplication fee: INR 0",
+              "published": "2026-12-02",
+              "relation": "context",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "older-cycle",
+      "description": "Older cycle",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Juniper Arc Labs recruiting notice",
+              "url": "https://careers.older-cycle.example/notices/p1",
+              "excerpt": "Juniper Arc Labs | Data Analyst | Nashik | Graduate intake 2025\nApplication deadline: 2025-12-30",
+              "published": "2026-12-02",
+              "relation": "context",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "different-company",
+      "description": "Different company",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Red Alder Research recruiting notice",
+              "url": "https://careers.different-company.example/notices/p1",
+              "excerpt": "Red Alder Research | Data Analyst | Ahmedabad | Graduate intake 2026\nInterview location: Nashik office",
+              "published": "2026-12-02",
+              "relation": "context",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "missing-listing",
+      "description": "Missing listing",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Northstar Quill Technologies recruiting notice",
+              "url": "https://careers.missing-listing.example/notices/p1",
+              "excerpt": "Northstar Quill Technologies careers\nThere are no searchable listings on this page today. Archived notices may be unavailable.",
+              "published": "2026-12-02",
+              "relation": "context",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "quoted-allegation",
+      "description": "Quoted allegation",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Willowridge Data recruiting notice",
+              "url": "https://careers.quoted-allegation.example/notices/p1",
+              "excerpt": "Willowridge Data campus monitoring bulletin\nA student forwarded a message that said, “Application fee: INR 999”. The bulletin reproduces this claim for review and says its authors could not establish whether it applies to the Data Analyst opening in Pune for Graduate intake 2026.",
+              "published": "2026-12-02",
+              "relation": "context",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "silent-on-fees",
+      "description": "Silent on fees",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [],
+            "context_references": [
+              "P1"
+            ],
+            "groups": 0,
+            "relations": {
+              "P1": "context"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Selection process only",
+              "url": "https://careers.silent-on-fees.example/notices/p1",
+              "excerpt": "Harborlark Digital | Data Analyst | Mumbai | Graduate intake 2026\nHiring process: Online assessment",
+              "published": "2026-12-02",
+              "relation": "context",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "same-notice-inconsistent",
+      "description": "Same notice inconsistent",
+      "passed": true,
+      "checks": [
+        {
+          "claim_id": "C1",
+          "passed": true,
+          "expected": {
+            "claim_id": "C1",
+            "verdict": "Insufficient evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "observed": {
+            "verdict": "Insufficient evidence",
+            "references": [
+              "P1",
+              "P2"
+            ],
+            "context_references": [],
+            "groups": 1,
+            "relations": {
+              "P1": "support",
+              "P2": "contradict"
+            }
+          },
+          "exact_excerpts": true,
+          "original_preserved": true,
+          "citations": [
+            {
+              "passage_id": "P1",
+              "title": "Silverfern Logic recruiting notice",
+              "url": "https://careers.same-notice-inconsistent.example/notices/p1",
+              "excerpt": "Silverfern Logic | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-22",
+              "published": "2026-12-02",
+              "relation": "support",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-22"
+            },
+            {
+              "passage_id": "P2",
+              "title": "Silverfern Logic recruiting notice",
+              "url": "https://careers.same-notice-inconsistent.example/notices/p2",
+              "excerpt": "Silverfern Logic | Data Analyst | Bengaluru | Graduate intake 2026\nApplication deadline: 2026-12-29",
+              "published": "2026-12-03",
+              "relation": "contradict",
+              "authority": "first-party",
+              "origin": "P1",
+              "event_date": "2026-12-29"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "graduate-demo": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "Contradicted",
+      "references": [
+        "P2",
+        "P6"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P2": "contradict",
+        "P6": "contradict"
+      }
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "Supported",
+      "references": [
+        "P3"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P3": "support"
+      }
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P4",
+        "P5"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P4": "support",
+        "P5": "contradict"
+      }
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [],
+      "groups": 0,
+      "relations": {}
+    }
+  ],
+  "deadline-early": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "deadline-late": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "deadline-month": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "title-mismatch": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "fee-disagrees": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "process-disagrees": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "venue-disagrees": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "venue-format": [
+    {
+      "claim_id": "C1",
+      "verdict": "Contradicted",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "contradict"
+      }
+    }
+  ],
+  "deadline-confirmed": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    }
+  ],
+  "fee-confirmed-free": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    }
+  ],
+  "fee-confirmed-paid": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    }
+  ],
+  "role-confirmed": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    }
+  ],
+  "process-confirmed": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    }
+  ],
+  "venue-confirmed": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    }
+  ],
+  "repeated-notice": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support",
+        "P2": "support"
+      }
+    }
+  ],
+  "secondary-confirmation": [
+    {
+      "claim_id": "C1",
+      "verdict": "Supported",
+      "references": [
+        "P1"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support"
+      }
+    }
+  ],
+  "deadline-conflict": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ],
+  "fee-conflict": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ],
+  "process-conflict": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ],
+  "interview-city-conflict": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ],
+  "title-conflict": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ],
+  "deadline-conflict-with-reprint": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict",
+        "P3": "support"
+      }
+    }
+  ],
+  "venue-format-conflict": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ],
+  "process-conflict-secondary": [
+    {
+      "claim_id": "C1",
+      "verdict": "Conflicting evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 2,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ],
+  "similar-role": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [
+        "P1"
+      ],
+      "groups": 0,
+      "relations": {
+        "P1": "context"
+      }
+    }
+  ],
+  "other-city": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [
+        "P1"
+      ],
+      "groups": 0,
+      "relations": {
+        "P1": "context"
+      }
+    }
+  ],
+  "older-cycle": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [
+        "P1"
+      ],
+      "groups": 0,
+      "relations": {
+        "P1": "context"
+      }
+    }
+  ],
+  "different-company": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [
+        "P1"
+      ],
+      "groups": 0,
+      "relations": {
+        "P1": "context"
+      }
+    }
+  ],
+  "missing-listing": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [
+        "P1"
+      ],
+      "groups": 0,
+      "relations": {
+        "P1": "context"
+      }
+    }
+  ],
+  "quoted-allegation": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [
+        "P1"
+      ],
+      "groups": 0,
+      "relations": {
+        "P1": "context"
+      }
+    }
+  ],
+  "silent-on-fees": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [],
+      "context_references": [
+        "P1"
+      ],
+      "groups": 0,
+      "relations": {
+        "P1": "context"
+      }
+    }
+  ],
+  "same-notice-inconsistent": [
+    {
+      "claim_id": "C1",
+      "verdict": "Insufficient evidence",
+      "references": [
+        "P1",
+        "P2"
+      ],
+      "context_references": [],
+      "groups": 1,
+      "relations": {
+        "P1": "support",
+        "P2": "contradict"
+      }
+    }
+  ]
+}

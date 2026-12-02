@@ -1,0 +1,6 @@
+streamlit>=1.55,<2
+langgraph>=1,<2
+pydantic>=2.10,<3
+beautifulsoup4>=4.13,<5
+python-dotenv>=1,<2
+tzdata>=2025
